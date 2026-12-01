@@ -1,0 +1,35 @@
+
+Loaded references: 4389
+Loaded descriptors: 1199655
+Descriptor memory: 36.611 MiB
+Database loading time: 125.602 ms
+[ WARN:0@0.199] global net_impl_backend.cpp:345 cv::dnn::dnn5_v20260605::Net::Impl::setPreferableTarget Targets are not supported by the new graph engine for now
+
+
+Input ORB features: 458
+References compared: 20
+Descriptor comparisons: 1713378
+ORB extraction: 2.080 ms
+Landmark shortlist: 0.507 ms
+RAM retrieval: 0.013 ms
+Hamming matching: 8.244 ms
+Match scoring: 0.913 ms
+Result sorting: 0.013 ms
+Total classification: 11.834 ms
+
+
+Iterations: 100
+Average detection: 6.421 ms
+Average classification: 13.765 ms
+Average total: 20.225 ms
+Median: 20.094 ms
+Minimum: 15.445 ms
+Maximum: 31.271 ms
+P95: 23.655 ms
+
+
+1. Mesh: b51c4cf6cfd0814630463dbc | View: 006 | Matches: 18 | Score: 0.0766 | Landmark distance: 0.0263 | Mask available: False
+2. Mesh: df5d119d7729fd926b6b2d8d | View: 005 | Matches: 15 | Score: 0.0694 | Landmark distance: 0.0119 | Mask available: False
+3. Mesh: 3ae7724e783131bc37ef9dd2 | View: 008 | Matches: 10 | Score: 0.0637 | Landmark distance: 0.0304 | Mask available: False
+4. Mesh: 87d66515bdc0de80d64cfc24 | View: 010 | Matches: 17 | Score: 0.0605 | Landmark distance: 0.0274 | Mask available: False
+5. Mesh: c7090ede47ce3c78124861ee | View: 002 | Matches: 6 | Score: 0.0583 | Landmark distance: 0.0242 | Mask available: False
